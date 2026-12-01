@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-24T16:42:58.886Z",
+  "updatedAt": "2026-12-01T19:26:35.904Z",
   "tiers": [
     {
       "id": "rushmore",
@@ -1765,6 +1765,13 @@
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_600x900.jpg",
       "coverType": "box",
       "rawgId": 391403
+    },
+    {
+      "id": "j3od3ygu",
+      "title": "Zero Parades",
+      "cover": "https://media.rawg.io/media/resize/640/-/games/52b/52bc4034309ecefe64b25e4c75a6b525.jpg",
+      "coverType": "art",
+      "rawgId": 1017366
     }
   ]
 }
